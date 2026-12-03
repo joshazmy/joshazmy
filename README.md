@@ -1,7 +1,7 @@
 # Joshua Azmy
 
-Self-taught developer in Orlando, Florida. I ship small tools and finish them:
-Chrome extensions, local-first AI utilities, Linux desktop apps.
+Self-taught developer in Orlando, Florida. I ship tools people pay for and run my own
+servers and AI agents: Chrome extensions, voice agents, local-first AI utilities.
 
 Currently building **Tavuno** — an AI phone receptionist for small businesses — and
 finishing Harvard's CS50P.
@@ -32,6 +32,7 @@ finishing Harvard's CS50P.
 
 ### Stack
 
-Python · JavaScript · SQLite · Django · Chrome MV3 · Linux · Git
+Python · JavaScript · SQL · Django · REST APIs · Cloudflare Workers/D1 · Twilio ·
+ElevenLabs · Chrome MV3 · Linux servers · Tailscale · MCP · Git
 
 [joshazmy.me](https://joshazmy.me) · joshuaazmy@pm.me
