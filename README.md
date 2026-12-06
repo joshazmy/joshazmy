@@ -18,7 +18,7 @@ finishing Harvard's CS50P.
   panel for After Effects: local models, Codex, Devin ACP, OpenCode, any CLI.
 - **[claude-usage-gauge](https://github.com/joshazmy/claude-usage-gauge)** — ESP32-S3
   desk gadget showing live Claude usage as pixel art.
-- **[Yapel](https://github.com/joshazmy/cider-ytm)** — Linux desktop player for YouTube
+- **[Yapel](https://github.com/joshazmy/yapel)** — Linux desktop player for YouTube
   Music, GPL fork of Limusic, with end-to-end tests.
 
 ### Open source
@@ -35,4 +35,4 @@ finishing Harvard's CS50P.
 Python · JavaScript · SQL · Django · REST APIs · Cloudflare Workers/D1 · Twilio ·
 ElevenLabs · Chrome MV3 · Linux servers · Tailscale · MCP · Git
 
-[joshazmy.me](https://joshazmy.me) · joshuaazmy@pm.me
+[joshazmy.me](https://joshazmy.me) · joshazmy@gmail.com
